@@ -60,15 +60,15 @@ html.static *{animation:none!important}
 .form textarea{resize:none}
 
 /* Small drawn examples that sit inside each service: a brand sheet, a month plan, a report and a first reply. */
-.art{--a-bg:var(--oat);--a-fg:var(--navy);--a-line:#CBC3B2;--a-mut:var(--muted);--a-acc:var(--blue);--a-on:var(--cream);--a-on2:#E6EAFF;--a-paper:#fff;background:var(--a-bg);color:var(--a-fg);padding:22px 22px 18px}
-.art-dark{--a-bg:var(--navy2);--a-fg:var(--cream);--a-line:#2B3F63;--a-mut:var(--dmuted);--a-acc:var(--cobalt);--a-on:var(--navy);--a-on2:var(--navy);--a-paper:var(--cream)}
-.art-blue{--a-bg:#1836D9;--a-fg:var(--cream);--a-line:rgba(245,241,232,.3);--a-mut:#E6EAFF;--a-acc:var(--navy);--a-paper:var(--cream)}
+.art{--a-bg:var(--oat);--a-fg:var(--navy);--a-line:#CBC3B2;--a-mut:var(--muted);--a-acc:var(--blue);--a-fill:var(--blue);--a-paper:#fff;background:var(--a-bg);color:var(--a-fg);padding:22px 22px 18px}
+.art-dark{--a-bg:var(--navy2);--a-fg:var(--cream);--a-line:#2B3F63;--a-mut:var(--dmuted);--a-acc:var(--cobalt);--a-fill:var(--blue);--a-paper:var(--cream)}
+.art-blue{--a-bg:#1836D9;--a-fg:var(--cream);--a-line:rgba(245,241,232,.3);--a-mut:#E6EAFF;--a-acc:var(--navy);--a-fill:var(--navy);--a-paper:var(--cream)}
 .art figcaption{margin-top:16px;color:var(--a-mut)}
 .bs{display:grid;gap:10px}
 .bs-logo{display:flex;align-items:center;gap:12px;padding:24px 22px;background:var(--navy);color:var(--cream);font-family:var(--display);font-weight:800;font-size:21px;letter-spacing:.02em}
 .bs-logo svg{width:52px;height:33px;flex:none}
-.bs-sw{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}
-.bs-sw i{display:block;height:44px;border:1px solid var(--a-line)}
+.bs-sw{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;padding:6px;background:var(--navy)}
+.bs-sw i{display:block;height:38px;border:1px solid #2B3F63}
 .bs-type{display:flex;align-items:center;gap:14px;padding-top:10px;border-top:1px solid var(--a-line)}
 .bs-type b{font-family:var(--display);font-weight:800;font-size:44px;letter-spacing:-.04em;line-height:1}
 .bs-type span{font-size:13px;line-height:1.4}
@@ -76,7 +76,7 @@ html.static *{animation:none!important}
 .cal b,.cal i{display:grid;place-items:center;height:34px;font-family:var(--mono);font-style:normal;font-size:13px;font-weight:500}
 .cal b{height:22px;color:var(--a-mut)}
 .cal i{border:1px solid var(--a-line)}
-.cal .r{background:var(--a-acc);color:var(--a-on);border-color:var(--a-acc)}
+.cal .r{background:var(--a-fill);color:var(--cream);border-color:var(--a-fill)}
 .cal .c{background:var(--a-fg);color:var(--a-bg);border-color:var(--a-fg)}
 .cal .s{border-color:var(--a-fg)}
 .cal-key{display:flex;flex-wrap:wrap;gap:4px 16px;margin-top:12px;font-size:13px}
@@ -88,10 +88,10 @@ html.static *{animation:none!important}
 .chat{display:grid;gap:10px}
 .chat p{max-width:88%;padding:10px 14px;font-size:13px;line-height:1.45;border-radius:14px}
 .chat .in{background:var(--a-paper);color:var(--navy);justify-self:start;border-bottom-left-radius:2px}
-.chat .out{background:var(--a-acc);color:var(--a-on);justify-self:end;border-bottom-right-radius:2px}
+.chat .out{background:var(--a-fill);color:var(--cream);font-weight:500;justify-self:end;border-bottom-right-radius:2px}
 .art-blue .chat .out{color:var(--cream)}
 .chat small{display:block;margin-top:4px;font-family:var(--mono);font-size:13px;color:var(--muted)}
-.chat .out small{color:var(--a-on2)}
+.chat .out small{color:#E6EAFF;font-weight:400}
 
 
 :root{--edge:max(var(--pad),calc((100vw - 1360px)/2 + var(--pad)));--gut:clamp(24px,4.2vw,64px);--split:50%}
@@ -141,13 +141,14 @@ p.txt + p.txt{margin-top:18px}
 .text-link{font-family:var(--display);font-weight:600;font-size:16px;min-height:44px;display:inline-flex;align-items:center;text-underline-offset:5px}
 .mess{position:relative;height:100%}
 .mess li{position:absolute;padding:10px 16px;font-weight:600;white-space:nowrap}
-.mess li:nth-child(1){left:6%;top:8%;transform:rotate(-7deg);background:var(--navy);color:var(--cream);font-family:var(--display);font-weight:800;font-size:clamp(20px,2.4vw,34px)}
-.mess li:nth-child(2){left:30%;top:27%;transform:rotate(5deg);border:2px dashed var(--navy);font-family:var(--mono);font-size:17px}
+.mess li:nth-child(1){left:0;top:8%;transform:rotate(-7deg);background:var(--navy);color:var(--cream);font-family:var(--display);font-weight:800;font-size:clamp(20px,2.4vw,34px)}
+.mess li:nth-child(2){left:14%;top:27%;transform:rotate(5deg);border:2px dashed var(--navy);font-family:var(--mono);font-size:17px}
 .mess li:nth-child(3){left:2%;top:41%;transform:rotate(3deg);background:var(--oat);font-family:var(--mono);font-size:15px}
 .mess li:nth-child(4){left:27%;top:55%;transform:rotate(-4deg);border:2px solid var(--navy);border-radius:999px;font-size:17px}
 .mess li:nth-child(5){left:5%;top:70%;transform:rotate(6deg);background:var(--blue);color:var(--cream);font-size:16px}
 .mess li:nth-child(6){left:29%;top:84%;transform:rotate(-2deg);text-decoration:underline wavy;font-family:var(--display);font-weight:700;font-size:20px}
-.tidy{display:flex;flex-direction:column;justify-content:center;height:100%;max-width:26em;margin-left:auto}
+.tidy{display:flex;flex-direction:column;justify-content:center;height:100%;max-width:22em;margin-left:auto}
+.pile-label{display:none}
 .tidy li{display:flex;align-items:center;gap:14px;padding:15px 0;border-top:1px solid var(--lineD);font-family:var(--display);font-weight:600;font-size:clamp(17px,1.5vw,21px)}
 .tidy li:last-child{border-bottom:1px solid var(--lineD)}
 .tidy li i{width:22px;height:11px;background:var(--cobalt);clip-path:polygon(24% 0,100% 0,76% 100%,0 100%);flex:none}
@@ -168,7 +169,7 @@ p.txt + p.txt{margin-top:18px}
 /* Services */
 .svc-intro .off,.svc-intro .set{padding-top:clamp(40px,5vw,72px);padding-bottom:clamp(28px,3vw,44px)}
 .svc-intro .off{border-top:2px solid var(--navy)}.svc-intro .set{border-top:2px solid var(--cream)}
-.svc-intro h2{font-family:var(--display);font-weight:800;font-size:clamp(32px,5vw,74px);line-height:1;letter-spacing:-.045em}
+.svc-intro h2{font-family:var(--display);font-weight:800;font-size:clamp(32px,4.3vw,62px);line-height:1;letter-spacing:-.045em}
 .svc-intro .set h2{color:var(--cream)}
 .svc-intro p{margin-top:14px;font-size:17px;max-width:28em}
 .svc .off,.svc .set{padding-top:clamp(40px,5vw,72px);padding-bottom:clamp(48px,6vw,88px)}
@@ -189,21 +190,21 @@ p.txt + p.txt{margin-top:18px}
 .svc .signs li i{position:absolute;left:0;top:20px;width:22px;height:11px;background:var(--navy);clip-path:polygon(24% 0,100% 0,76% 100%,0 100%)}
 .svc h3{font-family:var(--display);font-weight:800;font-size:clamp(28px,3.2vw,46px);line-height:1;letter-spacing:-.04em}
 .svc .promise{margin-top:16px;font-size:17px;line-height:1.45;color:var(--d2);max-width:30em}
-.svc .set .art{margin-top:26px;max-width:440px}
+.svc .set .art{margin-top:16px}
 .svc h4{color:var(--dmuted);margin:38px 0 14px}
-.incl{display:grid;grid-template-columns:1fr 1fr;gap:0 28px}
-.incl li{padding:12px 0;border-top:1px solid var(--lineD)}
+.incl{display:grid;grid-template-columns:1fr}
+.incl li{display:grid;grid-template-columns:190px 1fr;gap:4px 20px;align-items:baseline;padding:12px 0;border-top:1px solid var(--lineD)}
 .incl strong{display:block;font-family:var(--display);font-weight:600;font-size:17px;letter-spacing:-.01em}
-.incl span{display:block;font-size:17px;line-height:1.42;color:var(--d2);margin-top:3px}
+.incl span{display:block;font-size:17px;line-height:1.42;color:var(--d2)}
 .how{position:relative}
 .how li{position:relative;display:grid;grid-template-columns:46px 1fr;gap:0 14px;padding:0 0 20px}
-.how .k{display:grid;place-items:center;width:46px;height:30px;background:var(--blue);color:var(--cream);font-family:var(--display);font-weight:800;font-size:17px;clip-path:polygon(22% 0,100% 0,78% 100%,0 100%)}
+.how .k{display:grid;place-items:center;width:46px;height:30px;background:var(--cobalt);color:var(--navy);font-family:var(--display);font-weight:800;font-size:17px;clip-path:polygon(22% 0,100% 0,78% 100%,0 100%)}
 .how strong{font-family:var(--display);font-weight:700;font-size:17px}
 .how .when{font-family:var(--mono);font-size:13px;letter-spacing:.05em;text-transform:uppercase;color:var(--dmuted);margin-left:10px;white-space:nowrap}
 .how p{grid-column:2;font-size:17px;line-height:1.42;color:var(--d2);margin-top:3px}
 .get li{position:relative;padding:10px 0 10px 30px;border-top:1px solid var(--lineD);font-weight:500;font-size:17px}
 .get li i{position:absolute;left:0;top:19px;width:18px;height:9px;background:var(--cobalt);clip-path:polygon(24% 0,100% 0,76% 100%,0 100%)}
-.facts{display:grid;grid-template-columns:1fr 1fr;gap:20px 28px;margin:34px 0 0;padding:22px 24px;background:var(--navy2)}
+.facts{display:grid;grid-template-columns:1fr 1fr;gap:20px 28px;margin:26px 0 0;padding:22px 24px;background:var(--navy2)}
 .facts dt{color:var(--dmuted);margin-bottom:4px}
 .facts dd{margin:0;font-weight:500;font-size:17px;line-height:1.4}
 .facts div:first-child{grid-column:1/-1}
@@ -215,7 +216,8 @@ p.txt + p.txt{margin-top:18px}
 /* One system: the split closes into a single blue band */
 .connect{position:relative;overflow:hidden;background:var(--blue);color:var(--cream);padding:clamp(64px,8vw,120px) 0}
 .connect .wrap{position:relative}
-.connect .h2,.connect .body,.chain{max-width:min(100%,640px)}
+.connect .h2{max-width:min(100%,900px)}
+.connect .body,.chain{max-width:min(100%,640px)}
 .connect .body{margin-top:22px;font-size:18px}
 .chain{margin-top:clamp(28px,3.6vw,48px)}
 .chain li{display:grid;grid-template-columns:96px 1fr;gap:12px;align-items:baseline;padding:14px 0;border-top:1px solid rgba(245,241,232,.4)}
@@ -248,6 +250,7 @@ p.txt + p.txt{margin-top:18px}
 .proc.one .off{border-top:1px solid var(--navy)}.proc.one .set{border-top:1px solid var(--lineD)}
 .proc.two .off,.proc.two .set{padding-top:0}
 .pstep .badge{display:grid;place-items:center;width:84px;height:52px;margin-bottom:20px;background:var(--blue);color:var(--cream);font-family:var(--display);font-weight:800;font-size:22px;clip-path:polygon(22% 0,100% 0,78% 100%,0 100%)}
+.set .pstep .badge{background:var(--cobalt);color:var(--navy)}
 .pstep h3{font-family:var(--display);font-weight:800;font-size:clamp(22px,2.4vw,34px);letter-spacing:-.035em;line-height:1.08}
 .pstep p{margin-top:10px;max-width:27em;font-size:18px}
 .off .pstep p{color:var(--ink2)}
@@ -334,8 +337,11 @@ p.txt + p.txt{margin-top:18px}
   .hero{height:auto;overflow:visible;cursor:auto}
   .l-off .half.a>*,.l-set .half.b>*{opacity:1}
   .l-set .half.a{display:none}
-  .fixit{display:inline-flex;justify-self:start;margin:0 var(--pad) 36px}
-  .label{font-size:11px}
+  .fixit{display:inline-flex;justify-self:start;margin:-14px var(--pad) 0}
+  .label{font-size:12px}
+  .pile-label{display:flex}
+  .l-off .half.a{order:0}.l-off .fixit{order:1}.l-off .half.b{order:2}
+  .who{display:flex;flex-wrap:wrap;gap:8px}.who li{margin:0}
   .svc .off .label{display:none}
   .jump{padding:0 var(--pad);gap:0;justify-content:space-between;overflow:hidden}
   .jump a{font-size:15px;min-width:44px;justify-content:center}
@@ -351,14 +357,15 @@ p.txt + p.txt{margin-top:18px}
   .mess.fixed{gap:10px}
   .mess:not(.fixed) li:nth-child(1){margin-bottom:12px}
   .hero{user-select:auto;-webkit-user-select:auto}
-  .half.b{padding-bottom:20px!important}
+  .half.b{padding-top:30px!important;padding-bottom:36px!important}
   .tidy{height:auto;max-width:none}
   .spine,.drag{display:none}
   .stick{position:static}
   .sec .off{padding-bottom:28px}.sec .set{padding-top:36px}
   .svc .off{padding-bottom:30px}.svc .set{border-top:0;padding-top:34px}
   .svc-intro .set{display:none}
-  .bigmark{display:none}
+  .bigmark{width:72vw;right:-16vw;bottom:-13vw}
+  .connect{padding-bottom:46vw}
   .proj figure{margin:0!important}
   .proj:not(.flip) .set{background:var(--cream);color:var(--navy)}
   .proj:not(.flip) .set .place{color:var(--muted)}.proj:not(.flip) .set .line{color:var(--ink2)}.proj:not(.flip) .set .mono{color:var(--blue)}
@@ -376,10 +383,11 @@ p.txt + p.txt{margin-top:18px}
   .foot .set .foot-row{justify-content:flex-start}
 }
 @media (max-width:560px){
-  .incl,.facts{grid-template-columns:1fr}
+  .incl,.facts,.incl li{grid-template-columns:1fr}
   .how .when{display:block;margin-left:0}
 }
 html.static .nav{position:relative}
+@media (max-height:780px) and (min-width:901px){.stick{top:132px}.svc .num{font-size:88px;margin-bottom:14px}}
 html.static .stick{position:static}
 html.static .jump{position:static}
 
@@ -401,7 +409,7 @@ html.static .jump{position:static}
       <span class="big" aria-hidden="true">OFF</span>
       <div><p class="say">Your business is good. Something in your marketing is a little off.</p><div class="foot-cta" style="margin-top:20px"><a class="btn btn-navy" href="#services">See what we fix</a></div></div>
     </div>
-    <div class="half b"><ul class="mess" aria-label="Things that are off"><li data-alt="One clear offer">50% OFF!!! CALL NOW</li><li data-alt="A menu people can read">Menu photographed on a phone</li><li data-alt="One logo, used the same way everywhere">logo_final_v7_NEW.png</li><li data-alt="Ads that bring enquiries">Boosted post: 3 likes</li><li data-alt="A website that's up to date">Website last updated in 2016</li><li data-alt="Enquiries answered while they're warm">Replied 6 hours later</li></ul></div>
+    <div class="half b"><p class="label mono pile-label"><i class="bar-i"></i>What's off, for example</p><ul class="mess" aria-label="Things that are off"><li data-alt="One clear offer">50% OFF!!! CALL NOW</li><li data-alt="A menu people can read">Menu photographed on a phone</li><li data-alt="One logo, used the same way everywhere">logo_final_v7_NEW.png</li><li data-alt="Ads that bring enquiries">Boosted post: 3 likes</li><li data-alt="A website that's up to date">Website last updated in 2016</li><li data-alt="Enquiries answered while they're warm">Replied 6 hours later</li></ul></div>
     <button class="fixit btn btn-blue" type="button" aria-pressed="false">Tap to set it right</button>
   </div>
   <div class="layer l-set on-dark">
@@ -440,6 +448,7 @@ html.static .jump{position:static}
     <p class="label mono"><i class="dot"></i>How we set it right</p>
     <h3>Branding &amp; Strategy</h3>
     <p class="promise">A brand people recognise, and a clear reason to choose you over the place down the road.</p>
+    <dl class="facts"><div><dt class="mono">Who it's for</dt><dd>New businesses that need a name and a look, and established ones whose look no longer matches how good they are.</dd></div><div><dt class="mono">Timeline</dt><dd>Usually 5 to 6 weeks</dd></div><div><dt class="mono">What we need from you</dt><dd>Two working sessions with the person who makes the final decision.</dd></div></dl>
     <figure class="art art-branding art-dark"><div class="bs"><div class="bs-logo"><svg class="" viewBox="0 0 254 160" aria-hidden="true" focusable="false"><polygon points="42,0 222,0 200,40 20,40" fill="#F5F1E8"/><polygon points="74,60 254,60 232,100 52,100" fill="#4E77FF"/><polygon points="22,120 202,120 180,160 0,160" fill="#F5F1E8"/></svg>OFFSET</div><div class="bs-sw"><i style="background:#F5F1E8"></i><i style="background:#0B172B"></i><i style="background:#1E40FF"></i><i style="background:#C8F526"></i></div><div class="bs-type"><b>Aa</b><span>One typeface for headlines, one for reading, one for labels.</span></div></div><figcaption class="mono">A page from our own guidelines</figcaption></figure>
     <h4 class="mono">Everything included</h4>
     <ul class="incl"><li><strong>Discovery session</strong><span>We sit with you and your team to understand the business, the customers and the numbers.</span></li><li><strong>Customer and competitor research</strong><span>Who buys from you, who they compare you with, and what those competitors are getting right.</span></li><li><strong>Positioning</strong><span>One page that says who you're for and why you're the better choice. Every design decision follows from it.</span></li><li><strong>Naming and tagline</strong><span>For new businesses, new branches or new products, when you need them.</span></li><li><strong>Brand messaging</strong><span>The words for your website, your bio, your pitch and your front desk.</span></li><li><strong>Logo design</strong><span>A main logo with the smaller versions you need for profile pictures, stamps and signage.</span></li><li><strong>Colour and type system</strong><span>Colours and fonts chosen to work on a phone screen, a printed menu and a shop front.</span></li><li><strong>Patterns, icons and photo style</strong><span>The supporting pieces that make a post recognisable before anyone reads your name.</span></li><li><strong>Everything you print</strong><span>Signage, packaging, menus, uniforms, stationery, social templates. Whatever your business prints, we design it so it's ready to produce.</span></li><li><strong>Brand guidelines</strong><span>A clear document your printer, your staff and any future designer can follow.</span></li></ul>
@@ -447,7 +456,6 @@ html.static .jump{position:static}
     <ol class="how"><li style="--i:0"><span class="k" data-fig="para" aria-hidden="true">1</span><div><strong>Discover</strong><span class="when">Week 1</span></div><p>We learn the business, speak to your team and study your customers and competitors.</p></li><li style="--i:1"><span class="k" data-fig="para" aria-hidden="true">2</span><div><strong>Position</strong><span class="when">Week 2</span></div><p>We write down who you're for and why you win. You approve this before any design starts.</p></li><li style="--i:2"><span class="k" data-fig="para" aria-hidden="true">3</span><div><strong>Design</strong><span class="when">Weeks 3 to 4</span></div><p>You see two or three directions on real things, like your signboard and your feed, and choose one.</p></li><li style="--i:3"><span class="k" data-fig="para" aria-hidden="true">4</span><div><strong>Build and hand over</strong><span class="when">Weeks 5 to 6</span></div><p>We complete the full system, prepare every file and walk your team through the guidelines.</p></li></ol>
     <h4 class="mono">What you walk away with</h4>
     <ul class="get"><li><i></i>A one-page positioning document</li><li><i></i>Logo files in every format you'll be asked for</li><li><i></i>Colour codes and font files</li><li><i></i>Brand guidelines as a PDF</li><li><i></i>Ready-to-use social media templates</li><li><i></i>Print-ready files for signage and packaging</li></ul>
-    <dl class="facts"><div><dt class="mono">Who it's for</dt><dd>New businesses that need a name and a look, and established ones whose look no longer matches how good they are.</dd></div><div><dt class="mono">Timeline</dt><dd>Usually 5 to 6 weeks</dd></div><div><dt class="mono">What we need from you</dt><dd>Two working sessions with the person who makes the final decision.</dd></div></dl>
     <div class="honest"><p class="mono">Worth knowing</p><p class="t">We start with positioning and get to the logo after that. A new logo on an unclear business only makes the confusion look nicer.</p><a class="btn btn-cream" href="#contact">Ask about branding</a></div>
   </div>
 </article>
@@ -462,14 +470,14 @@ html.static .jump{position:static}
     <p class="label mono"><i class="dot"></i>How we set it right</p>
     <h3>Social Media</h3>
     <p class="promise">A feed that gives people a reason to remember you, planned a month ahead so it never depends on your mood.</p>
+    <dl class="facts"><div><dt class="mono">Who it's for</dt><dd>Owners who know they should be posting and don't have the time, the plan or the designer to do it properly.</dd></div><div><dt class="mono">Timeline</dt><dd>Monthly, with setup in the first month</dd></div><div><dt class="mono">What we need from you</dt><dd>About an hour a month for planning, plus the clips on your checklist.</dd></div></dl>
     <figure class="art art-social art-dark"><div class="cal"><b>M</b><b>T</b><b>W</b><b>T</b><b>F</b><b>S</b><b>S</b><i class="r">R</i><i></i><i></i><i class="c">C</i><i></i><i class="s">S</i><i></i><i></i><i class="c">C</i><i></i><i></i><i class="r">R</i><i></i><i class="s">S</i><i class="r">R</i><i></i><i></i><i class="c">C</i><i></i><i></i><i class="s">S</i><i></i><i class="r">R</i><i></i><i class="c">C</i><i></i><i class="s">S</i><i></i></div><p class="cal-key"><span>R Reel</span><span>C Carousel</span><span>S Story set</span></p><figcaption class="mono">A sample month, planned before it starts</figcaption></figure>
     <h4 class="mono">Everything included</h4>
-    <ul class="incl"><li><strong>Monthly content plan</strong><span>Topics and hooks agreed with you up front, each tied to something you want people to do.</span></li><li><strong>Content series made for your business</strong><span>Repeatable formats people start to recognise, so you're never hunting for festival greetings.</span></li><li><strong>Post and carousel design</strong><span>Designed in your brand, sized properly for each platform.</span></li><li><strong>Reel and short video editing</strong><span>Cut for the first three seconds, with captions on screen for people watching on mute.</span></li><li><strong>Captions in your voice</strong><span>Written the way you'd explain it to a customer at the counter.</span></li><li><strong>Stories and highlight covers</strong><span>So the top of your profile answers the questions people always ask.</span></li><li><strong>Scheduling and posting</strong><span>We put everything up on the agreed days. You don't have to remember.</span></li><li><strong>Monthly filming checklist</strong><span>A short list of clips to record on your phone, so we always have real footage of your business.</span></li><li><strong>Profile clean-up</strong><span>Bio, link, pinned posts and highlights set up in the first month.</span></li><li><strong>Monthly review</strong><span>What worked, what didn't and what we'll change next month, in plain language.</span></li></ul>
+    <ul class="incl"><li><strong>Monthly content plan</strong><span>Topics and opening lines agreed with you up front, each tied to something you want people to do.</span></li><li><strong>Content series made for your business</strong><span>Repeatable formats people start to recognise, so you're never hunting for festival greetings.</span></li><li><strong>Post and carousel design</strong><span>Designed in your brand, sized properly for each platform.</span></li><li><strong>Reel and short video editing</strong><span>Edited so the first three seconds make people stay, with captions on screen for people watching on mute.</span></li><li><strong>Captions in your voice</strong><span>Written the way you'd explain it to a customer at the counter.</span></li><li><strong>Stories and highlight covers</strong><span>So the top of your profile answers the questions people always ask.</span></li><li><strong>Scheduling and posting</strong><span>We put everything up on the agreed days. You don't have to remember.</span></li><li><strong>Monthly filming checklist</strong><span>A short list of clips to record on your phone, so we always have real footage of your business.</span></li><li><strong>Profile clean-up</strong><span>Bio, link, pinned posts and highlights set up in the first month.</span></li><li><strong>Monthly review</strong><span>What worked, what didn't and what we'll change next month, in plain language.</span></li></ul>
     <h4 class="mono">How it works, step by step</h4>
     <ol class="how"><li style="--i:0"><span class="k" data-fig="para" aria-hidden="true">1</span><div><strong>Plan</strong><span class="when">First days of the month</span></div><p>We agree the month's topics and opening lines with you before anything is designed.</p></li><li style="--i:1"><span class="k" data-fig="para" aria-hidden="true">2</span><div><strong>You send footage</strong><span class="when">By the end of week 1</span></div><p>You record the clips on the checklist and send them over with any new photos.</p></li><li style="--i:2"><span class="k" data-fig="para" aria-hidden="true">3</span><div><strong>We design, edit and write</strong><span class="when">Weeks 2 to 3</span></div><p>You review the whole month in one batch, with up to two rounds of changes.</p></li><li style="--i:3"><span class="k" data-fig="para" aria-hidden="true">4</span><div><strong>Post and review</strong><span class="when">All month</span></div><p>We post on schedule, then sit down with you to look at what happened.</p></li></ol>
-    <h4 class="mono">What you walk away with</h4>
+    <h4 class="mono">What you get every month</h4>
     <ul class="get"><li><i></i>A full month of content, planned and designed</li><li><i></i>Edited reels with on-screen captions</li><li><i></i>A profile that looks finished</li><li><i></i>A filming checklist every month</li><li><i></i>A monthly review you can read in five minutes</li></ul>
-    <dl class="facts"><div><dt class="mono">Who it's for</dt><dd>Owners who know they should be posting and don't have the time, the plan or the designer to do it properly.</dd></div><div><dt class="mono">Timeline</dt><dd>Monthly, with setup in the first month</dd></div><div><dt class="mono">What we need from you</dt><dd>About an hour a month for planning, plus the clips on your checklist.</dd></div></dl>
     <div class="honest"><p class="mono">Worth knowing</p><p class="t">We design and edit using photos and footage you supply. We don't run shoots or production. Some posts will bring enquiries quickly and others will slowly build trust, and a healthy page needs both.</p><a class="btn btn-cream" href="#contact">Ask about social media</a></div>
   </div>
 </article>
@@ -484,14 +492,14 @@ html.static .jump{position:static}
     <p class="label mono"><i class="dot"></i>How we set it right</p>
     <h3>Paid Ads</h3>
     <p class="promise">Reach people who could become customers, and always know what each enquiry cost you.</p>
+    <dl class="facts"><div><dt class="mono">Who it's for</dt><dd>Businesses that already get some enquiries and want more of the right ones.</dd></div><div><dt class="mono">Timeline</dt><dd>First ads live in about 2 weeks</dd></div><div><dt class="mono">What we need from you</dt><dd>Access to your ad account and page, an ad budget that is separate from our fee, and an honest count of which enquiries became customers.</dd></div></dl>
     <figure class="art art-ads art-dark"><ul class="fun"><li><span>Saw the ad</span><i data-fig="para" style="width:100%"></i></li><li><span>Clicked</span><i data-fig="para" style="width:66%"></i></li><li><span>Enquired</span><i data-fig="para" style="width:36%"></i></li><li><span>Booked</span><i data-fig="para" style="width:18%"></i></li></ul><p class="fun-foot">The report follows each ad from the first view to the booking, and shows what each booking cost.</p><figcaption class="mono">What the monthly report follows</figcaption></figure>
     <h4 class="mono">Everything included</h4>
-    <ul class="incl"><li><strong>Account and tracking setup</strong><span>Set up in your own ad account, so every enquiry can be traced back to the ad that produced it.</span></li><li><strong>Audience and offer planning</strong><span>Who we want to reach, what we're offering them, and what counts as a real lead.</span></li><li><strong>The ads themselves</strong><span>Images, videos and copy in several versions, so we can find out what your buyers respond to.</span></li><li><strong>Meta ads</strong><span>Campaigns on Instagram and Facebook.</span></li><li><strong>Google ads</strong><span>Campaigns that catch people already searching for what you sell.</span></li><li><strong>Landing page and WhatsApp check</strong><span>We test where the ad sends people before you spend money sending them there.</span></li><li><strong>Weekly tuning</strong><span>We switch off what isn't working and move the budget to what is.</span></li><li><strong>Monthly report</strong><span>Money spent, enquiries received and cost per enquiry, with our plan for the next month.</span></li></ul>
+    <ul class="incl"><li><strong>Account and tracking setup</strong><span>Set up in your own ad account, so every enquiry can be traced back to the ad that produced it.</span></li><li><strong>Audience and offer planning</strong><span>Who we want to reach, what we're offering them, and what counts as a real enquiry.</span></li><li><strong>The ads themselves</strong><span>Images, videos and copy in several versions, so we can find out what your buyers respond to.</span></li><li><strong>Meta ads</strong><span>Campaigns on Instagram and Facebook.</span></li><li><strong>Google ads</strong><span>Campaigns that catch people already searching for what you sell.</span></li><li><strong>Landing page and WhatsApp check</strong><span>We test where the ad sends people before you spend money sending them there.</span></li><li><strong>Weekly tuning</strong><span>We switch off what isn't working and move the budget to what is.</span></li><li><strong>Monthly report</strong><span>Money spent, enquiries received and cost per enquiry, with our plan for the next month.</span></li></ul>
     <h4 class="mono">How it works, step by step</h4>
-    <ol class="how"><li style="--i:0"><span class="k" data-fig="para" aria-hidden="true">1</span><div><strong>Check</strong><span class="when">Days 1 to 3</span></div><p>We look at your past ads, your page and how quickly enquiries get a reply today.</p></li><li style="--i:1"><span class="k" data-fig="para" aria-hidden="true">2</span><div><strong>Plan</strong><span class="when">Days 4 to 7</span></div><p>We agree the audience, the offer, the budget and what we'll count as a lead.</p></li><li style="--i:2"><span class="k" data-fig="para" aria-hidden="true">3</span><div><strong>Launch small</strong><span class="when">Week 2</span></div><p>Several versions go live on a modest budget so the results can pick the winner.</p></li><li style="--i:3"><span class="k" data-fig="para" aria-hidden="true">4</span><div><strong>Tune and report</strong><span class="when">Every week</span></div><p>We adjust weekly and report monthly, and you see the same numbers we see.</p></li></ol>
-    <h4 class="mono">What you walk away with</h4>
-    <ul class="get"><li><i></i>Campaigns running in an ad account you own</li><li><i></i>A set of tested ad creatives</li><li><i></i>Tracking that shows where each enquiry came from</li><li><i></i>A plain-language report every month</li></ul>
-    <dl class="facts"><div><dt class="mono">Who it's for</dt><dd>Businesses that already get some enquiries and want more of the right ones.</dd></div><div><dt class="mono">Timeline</dt><dd>First ads live in about 2 weeks</dd></div><div><dt class="mono">What we need from you</dt><dd>Access to your ad account and page, an ad budget that is separate from our fee, and an honest count of which enquiries became customers.</dd></div></dl>
+    <ol class="how"><li style="--i:0"><span class="k" data-fig="para" aria-hidden="true">1</span><div><strong>Check</strong><span class="when">Days 1 to 3</span></div><p>We look at your past ads, your page and how quickly enquiries get a reply today.</p></li><li style="--i:1"><span class="k" data-fig="para" aria-hidden="true">2</span><div><strong>Plan</strong><span class="when">Days 4 to 7</span></div><p>We agree the audience, the offer, the budget and what we'll count as an enquiry.</p></li><li style="--i:2"><span class="k" data-fig="para" aria-hidden="true">3</span><div><strong>Launch small</strong><span class="when">Week 2</span></div><p>Several versions go live on a modest budget so the results can pick the winner.</p></li><li style="--i:3"><span class="k" data-fig="para" aria-hidden="true">4</span><div><strong>Tune and report</strong><span class="when">Every week</span></div><p>We adjust weekly and report monthly, and you see the same numbers we see.</p></li></ol>
+    <h4 class="mono">What you get every month</h4>
+    <ul class="get"><li><i></i>Campaigns running in an ad account you own</li><li><i></i>A set of ads we've tested</li><li><i></i>Tracking that shows where each enquiry came from</li><li><i></i>A plain-language report every month</li></ul>
     <div class="honest"><p class="mono">Worth knowing</p><p class="t">Nobody can promise you a number of sales, and you should be careful with anyone who does. What we can promise is that you'll always know what was spent and what came back.</p><a class="btn btn-cream" href="#contact">Ask about paid ads</a></div>
   </div>
 </article>
@@ -499,35 +507,35 @@ html.static .jump{position:static}
   <div class="off"><div class="stick rv">
     <span class="num" aria-hidden="true">04</span>
     <p class="label mono"><i class="bar-i"></i>What's off</p>
-    <p class="q">Enquiries arrive and then quietly die.</p>
+    <p class="q">Enquiries come in and then go cold.</p>
     <ul class="signs"><li><i></i>Your website is a brochure nobody has updated in years.</li><li><i></i>WhatsApp enquiries wait hours for a reply because you're busy with a client.</li><li><i></i>Bookings live in a notebook, a chat thread and somebody's memory.</li><li><i></i>You pay for ads that send people to your Instagram page.</li></ul>
   </div></div>
   <div class="set on-dark">
     <p class="label mono"><i class="dot"></i>How we set it right</p>
     <h3>Websites &amp; Automation</h3>
     <p class="promise">A website that turns visitors into enquiries, and a follow-up system that keeps working while you're with a customer.</p>
+    <dl class="facts"><div><dt class="mono">Who it's for</dt><dd>Businesses whose enquiries come in by WhatsApp, calls and Instagram, and get lost somewhere between them.</dd></div><div><dt class="mono">Timeline</dt><dd>Usually about 5 weeks</dd></div><div><dt class="mono">What we need from you</dt><dd>Your photos, your prices or menu, and one person who can answer questions quickly.</dd></div></dl>
     <figure class="art art-web art-dark"><div class="chat"><p class="in">Hi, do you have a slot this Saturday?<small>7:42 pm</small></p><p class="out">Hi! Thanks for messaging. You can pick a Saturday slot here, and someone from the team will confirm it shortly.<small>7:42 pm, sent automatically</small></p></div><figcaption class="mono">A sample first reply</figcaption></figure>
     <h4 class="mono">Everything included</h4>
-    <ul class="incl"><li><strong>Page structure and copy</strong><span>We plan what each page has to do and write the words for you.</span></li><li><strong>Design in your brand</strong><span>Built from your brand system, so the site looks like the rest of your business.</span></li><li><strong>A build that loads fast on phones</strong><span>Most of your visitors arrive on a phone, often on a slow connection.</span></li><li><strong>Booking and enquiry buttons</strong><span>Call, WhatsApp, form or booking, placed where people are ready to act.</span></li><li><strong>Instant replies</strong><span>An automatic first reply on WhatsApp and forms, so nobody waits in silence.</span></li><li><strong>One enquiry list</strong><span>Every enquiry lands in a single sheet showing where it came from.</span></li><li><strong>Follow-up reminders</strong><span>Messages and reminders for the people who asked and didn't book.</span></li><li><strong>Review requests</strong><span>A polite message after each visit asking happy customers for a Google review.</span></li><li><strong>Google Business Profile setup</strong><span>So you appear properly on Maps and in local searches.</span></li><li><strong>Training and handover</strong><span>A short guide and a walkthrough, so your team can run it without us.</span></li></ul>
+    <ul class="incl"><li><strong>Page structure and copy</strong><span>We plan what each page has to do and write the words for you.</span></li><li><strong>Design in your brand</strong><span>Built from your brand system, so the site looks like the rest of your business.</span></li><li><strong>A build that loads fast on phones</strong><span>Most of your visitors arrive on a phone, often on a slow connection.</span></li><li><strong>Booking and enquiry buttons</strong><span>Call, WhatsApp, form or booking, placed where people are ready to act.</span></li><li><strong>Instant replies</strong><span>An automatic first reply on WhatsApp and forms, so nobody is left waiting.</span></li><li><strong>One enquiry list</strong><span>Every enquiry lands in a single sheet showing where it came from.</span></li><li><strong>Follow-up reminders</strong><span>Messages and reminders for the people who asked and didn't book.</span></li><li><strong>Review requests</strong><span>A polite message after each visit asking happy customers for a Google review.</span></li><li><strong>Google Business Profile setup</strong><span>So you appear properly on Maps and in local searches.</span></li><li><strong>Training and handover</strong><span>A short guide and a walkthrough, so your team can run it without us.</span></li></ul>
     <h4 class="mono">How it works, step by step</h4>
     <ol class="how"><li style="--i:0"><span class="k" data-fig="para" aria-hidden="true">1</span><div><strong>Map</strong><span class="when">Week 1</span></div><p>We trace how a stranger becomes a customer today and mark where people drop off.</p></li><li style="--i:1"><span class="k" data-fig="para" aria-hidden="true">2</span><div><strong>Write and design</strong><span class="when">Weeks 1 to 2</span></div><p>You approve the words and the look before we build anything.</p></li><li style="--i:2"><span class="k" data-fig="para" aria-hidden="true">3</span><div><strong>Build and connect</strong><span class="when">Weeks 3 to 4</span></div><p>We build the site and connect the forms, WhatsApp replies and enquiry list.</p></li><li style="--i:3"><span class="k" data-fig="para" aria-hidden="true">4</span><div><strong>Test, launch and train</strong><span class="when">Week 5</span></div><p>We test it on real phones, go live and show your team how to use it.</p></li></ol>
     <h4 class="mono">What you walk away with</h4>
-    <ul class="get"><li><i></i>A live website on a domain you own</li><li><i></i>Automatic first replies to every enquiry</li><li><i></i>One list with every lead and its source</li><li><i></i>A follow-up routine your team can keep up</li><li><i></i>A short written guide for your staff</li></ul>
-    <dl class="facts"><div><dt class="mono">Who it's for</dt><dd>Businesses whose enquiries come in by WhatsApp, calls and Instagram, and get lost somewhere between them.</dd></div><div><dt class="mono">Timeline</dt><dd>Usually about 5 weeks</dd></div><div><dt class="mono">What we need from you</dt><dd>Your photos, your prices or menu, and one person who can answer questions quickly.</dd></div></dl>
+    <ul class="get"><li><i></i>A live website on a domain you own</li><li><i></i>Automatic first replies to every enquiry</li><li><i></i>One list with every enquiry and where it came from</li><li><i></i>A follow-up routine your team can keep up</li><li><i></i>A short written guide for your staff</li></ul>
     <div class="honest"><p class="mono">Worth knowing</p><p class="t">You own the domain, the website and every account. If we ever stop working together, all of it stays with you.</p><a class="btn btn-cream" href="#contact">Ask about websites</a></div>
   </div>
 </article>
 </section>
 
 <section class="connect on-blue"><svg class="bigmark" viewBox="0 0 254 160" aria-hidden="true" focusable="false"><polygon points="42,0 222,0 200,40 20,40" fill="#0B172B"/><polygon points="74,60 254,60 232,100 52,100" fill="#F5F1E8"/><polygon points="22,120 202,120 180,160 0,160" fill="#0B172B"/></svg><div class="wrap">
-  <h2 class="h2">You can start with any one of them. Once they're joined up, customers stop slipping through the gaps.</h2>
-  <p class="body">An ad is only as good as the page it sends people to, and a page is only as convincing as the brand behind it. Start with whichever service fixes your biggest problem today. The others are built to plug in when you're ready.</p>
+  <h2 class="h2">You can start with any one of them, and add the others when you're ready.</h2>
+  <p class="body">Your ad can only do as well as the page it sends people to, and that page needs a brand people believe. So start with whichever service fixes your biggest problem today. Once all four are joined up, customers stop slipping through the gaps.</p>
   <ol class="chain"><li><strong class="mono">Brand</strong><span>People can tell you apart.</span></li><li><strong class="mono">Social</strong><span>They keep seeing you.</span></li><li><strong class="mono">Ads</strong><span>More of the right people find you.</span></li><li><strong class="mono">Website</strong><span>They enquire, and get an answer.</span></li></ol>
 </div></section>
 
 <section id="work" aria-label="Work">
   <div class="work-head split"><div class="off"><p class="label mono"><i class="bar-i"></i>Work</p><h2 class="h2">Brands we've helped look the part.</h2></div><div class="set on-dark"><p class="label mono"><i class="dot"></i>Who we work with</p><ul class="who"><li>Salons and med spas</li><li>Vet clinics and pet services</li><li>Cafés and restaurants</li><li>Skin and dental clinics</li><li>Interior studios</li><li>Gyms and fitness studios</li><li>Dance and music academies</li></ul></div></div>
-  <article class="proj split"><div class="off"><figure class="rv"><img src="../assets/fiore.jpg" alt="Fiore: A brand identity and packaging system for a new café, carried through to its social media." width="900" height="600" loading="lazy"></figure></div><div class="set on-dark txt-wrap"><div class="rv"><p class="mono">Branding and marketing</p><h3>Fiore</h3><p class="place">Fusion bagel café, Jubilee Hills</p><p class="line">A brand identity and packaging system for a new café, carried through to its social media.</p></div></div></article><article class="proj split flip"><div class="off txt-wrap"><div class="rv"><p class="mono">Branding</p><h3>Motowipe</h3><p class="place">Mobile car care, Hyderabad</p><p class="line">One identity that holds together from the letterhead to the business card.</p></div></div><div class="set on-dark"><figure class="rv mat"><img class="mul" src="../assets/motowipe.jpg" alt="Motowipe: One identity that holds together from the letterhead to the business card." width="808" height="632" loading="lazy"></figure></div></article><article class="proj split"><div class="off"><figure class="rv"><img src="../assets/nexterior.jpg" alt="Nexterior: Instagram content that teaches homeowners something useful, then moves the conversation to WhatsApp." width="900" height="690" loading="lazy"></figure></div><div class="set on-dark txt-wrap"><div class="rv"><p class="mono">Marketing</p><h3>Nexterior</h3><p class="place">Interior design, Hyderabad and Khammam</p><p class="line">Instagram content that teaches homeowners something useful, then moves the conversation to WhatsApp.</p></div></div></article>
+  <article class="proj split"><div class="off"><figure class="rv"><img src="../assets/fiore.jpg" alt="Fiore: A brand identity and packaging system for a new café, carried through to its social media." width="900" height="600" loading="lazy"></figure></div><div class="set on-dark txt-wrap"><div class="rv"><p class="mono">01 / Branding and marketing</p><h3>Fiore</h3><p class="place">Fusion bagel café, Jubilee Hills</p><p class="line">A brand identity and packaging system for a new café, carried through to its social media.</p></div></div></article><article class="proj split flip"><div class="off txt-wrap"><div class="rv"><p class="mono">02 / Branding</p><h3>Motowipe</h3><p class="place">Mobile car care, Hyderabad</p><p class="line">One identity that holds together from the letterhead to the business card.</p></div></div><div class="set on-dark"><figure class="rv mat"><img class="mul" src="../assets/motowipe.jpg" alt="Motowipe: One identity that holds together from the letterhead to the business card." width="808" height="632" loading="lazy"></figure></div></article><article class="proj split"><div class="off"><figure class="rv"><img src="../assets/nexterior.jpg" alt="Nexterior: Instagram content that teaches homeowners something useful, then moves the conversation to WhatsApp." width="900" height="690" loading="lazy"></figure></div><div class="set on-dark txt-wrap"><div class="rv"><p class="mono">03 / Marketing</p><h3>Nexterior</h3><p class="place">Interior design, Hyderabad and Khammam</p><p class="line">Instagram content that teaches homeowners something useful, then moves the conversation to WhatsApp.</p></div></div></article>
 </section>
 
 <section id="process" aria-label="How we work">
